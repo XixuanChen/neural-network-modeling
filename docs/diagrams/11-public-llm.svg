@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="312" viewBox="0 0 960 312" role="img" aria-labelledby="title description">
+<title id="title">Public LLM · Local inference and conversation history</title><desc id="description">A model-specific template formats the conversation. The tokenizer maps text to IDs. The model generates new IDs which are decoded and stored as the next reply. A token comparison shows the effect of case and whitespace.</desc>
+<rect width="960" height="312" fill="#F6F9FD" rx="16"/>
+<text x="113" y="32" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">CHAT HISTORY</text>
+<text x="345" y="32" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">TOKENIZER</text>
+<text x="598" y="32" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">LOCAL MODEL</text>
+<text x="845" y="32" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">NEW REPLY</text>
+<rect x="25" y="62" width="179" height="77" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="114.5" y="95.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Messages</text>
+<text x="114.5" y="118.5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">Roles + text</text>
+<path d="M211 100 L246 100" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M246 100 L237.0 104.3 L237.0 95.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="253" y="62" width="192" height="77" rx="10" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="349" y="95.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">Chat template</text>
+<text x="349" y="118.5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1656C4" text-anchor="middle">Prompt → IDs</text>
+<path d="M452 100 L488 100" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M488 100 L479.0 104.3 L479.0 95.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="496" y="62" width="200" height="77" rx="10" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="596" y="95.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">SmolLM2</text>
+<text x="596" y="118.5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1656C4" text-anchor="middle">Generate token IDs</text>
+<path d="M704 100 L745 100" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M745 100 L736.0 104.3 L736.0 95.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="751" y="62" width="184" height="77" rx="10" fill="#DCF6EF" stroke="#7AC9B7" stroke-width="1.5"/>
+<text x="843" y="95.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#007463" text-anchor="middle">Decode</text>
+<text x="843" y="118.5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#007463" text-anchor="middle">New IDs only</text>
+<path d="M843 145 L843 182 L114 182 L114 145" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114 145 L118.3 154.0 L109.7 154.0 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="261" y="165" width="437" height="33" rx="0" fill="#F6F9FD" stroke="none" stroke-width="1.5"/>
+<text x="480" y="188" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#007463" text-anchor="middle">Save both turns for the next question</text>
+<rect x="25" y="216" width="910" height="74" rx="11" fill="#E5EEF9" stroke="none" stroke-width="1.5"/>
+<text x="46" y="246" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#102943" text-anchor="start">Token IDs</text>
+<text x="46" y="269" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#47617B" text-anchor="start">SmolLM2</text>
+<text x="264" y="260" font-family="Consolas, Courier New, monospace" font-size="19" font-weight="500" fill="#102943" text-anchor="middle">“good”</text>
+<path d="M318 253 L344 253" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M344 253 L335.0 257.3 L335.0 248.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="386" y="260" font-family="Consolas, Courier New, monospace" font-size="19" font-weight="700" fill="#1656C4" text-anchor="middle">12018</text>
+<text x="508" y="260" font-family="Consolas, Courier New, monospace" font-size="19" font-weight="500" fill="#102943" text-anchor="middle">“ good”</text>
+<path d="M562 253 L588 253" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M588 253 L579.0 257.3 L579.0 248.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="630" y="260" font-family="Consolas, Courier New, monospace" font-size="19" font-weight="700" fill="#1656C4" text-anchor="middle">1123</text>
+<text x="752" y="260" font-family="Consolas, Courier New, monospace" font-size="19" font-weight="500" fill="#102943" text-anchor="middle">“Good”</text>
+<path d="M806 253 L832 253" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M832 253 L823.0 257.3 L823.0 248.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="874" y="260" font-family="Consolas, Courier New, monospace" font-size="19" font-weight="700" fill="#1656C4" text-anchor="middle">14229</text>
+</svg>

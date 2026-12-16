@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="312" viewBox="0 0 960 312" role="img" aria-labelledby="title description">
+<title id="title">Review sentiment · From two files to one label</title><desc id="description">Split reviews with their labels. Build a training vocabulary, pad each review on the left and use the final output of two LSTM layers. Select model weights on validation loss and score the test set once.</desc>
+<rect width="960" height="312" fill="#F6F9FD" rx="16"/>
+<text x="107" y="32" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">MATCH BY LINE</text>
+<text x="318" y="32" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">TRAINING TEXT</text>
+<text x="568" y="32" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">TWO LSTM LAYERS</text>
+<text x="834" y="32" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">PREDICTION</text>
+<rect x="22" y="63" width="171" height="65" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="107.5" y="90.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">reviews.txt</text>
+<text x="107.5" y="113.5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">“fast delivery”</text>
+<rect x="22" y="159" width="171" height="65" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="107.5" y="186.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">labels.txt</text>
+<text x="107.5" y="209.5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">positive</text>
+<path d="M194 95 L218 95 L232 95" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232 95 L223.0 99.3 L223.0 90.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="239" y="63" width="160" height="65" rx="10" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="319" y="90.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">Word IDs</text>
+<text x="319" y="113.5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1656C4" text-anchor="middle">Left pad to 200</text>
+<path d="M319 133 L319 158" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M319 158 L314.7 149.0 L323.3 149.0 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="252" y="167" width="11" height="10" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="252" y="180" width="11" height="10" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="252" y="193" width="11" height="10" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="266" y="167" width="11" height="10" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="266" y="180" width="11" height="10" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="266" y="193" width="11" height="10" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="280" y="167" width="11" height="10" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="280" y="180" width="11" height="10" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="280" y="193" width="11" height="10" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="294" y="167" width="11" height="10" rx="2" fill="#6396EE" stroke="none" stroke-width="1.5"/>
+<rect x="294" y="180" width="11" height="10" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="294" y="193" width="11" height="10" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="308" y="167" width="11" height="10" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="308" y="180" width="11" height="10" rx="2" fill="#6396EE" stroke="none" stroke-width="1.5"/>
+<rect x="308" y="193" width="11" height="10" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="322" y="167" width="11" height="10" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="322" y="180" width="11" height="10" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="322" y="193" width="11" height="10" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="336" y="167" width="11" height="10" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="336" y="180" width="11" height="10" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="336" y="193" width="11" height="10" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="350" y="167" width="11" height="10" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="350" y="180" width="11" height="10" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="350" y="193" width="11" height="10" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="364" y="167" width="11" height="10" rx="2" fill="#6396EE" stroke="none" stroke-width="1.5"/>
+<rect x="364" y="180" width="11" height="10" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="364" y="193" width="11" height="10" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="378" y="167" width="11" height="10" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="378" y="180" width="11" height="10" rx="2" fill="#6396EE" stroke="none" stroke-width="1.5"/>
+<rect x="378" y="193" width="11" height="10" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<text x="319" y="223" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">200 × 400</text>
+<path d="M396 184 L440 184 L440 164 L461 164" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M461 164 L452.0 168.3 L452.0 159.7 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="468" y="69" width="52" height="42" rx="8" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="494" y="96" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">…</text>
+<path d="M522 90 L549 90" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M549 90 L540.0 94.3 L540.0 85.7 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="552" y="69" width="52" height="42" rx="8" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="578" y="96" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">199</text>
+<path d="M606 90 L633 90" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M633 90 L624.0 94.3 L624.0 85.7 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="636" y="69" width="52" height="42" rx="8" fill="#DCF6EF" stroke="#007463" stroke-width="1.5"/>
+<text x="662" y="96" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#007463" text-anchor="middle">200</text>
+<rect x="468" y="143" width="52" height="42" rx="8" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="494" y="170" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">…</text>
+<path d="M522 164 L549 164" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M549 164 L540.0 168.3 L540.0 159.7 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M494 140 L494 115" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M494 115 L498.3 124.0 L489.7 124.0 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="552" y="143" width="52" height="42" rx="8" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="578" y="170" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">199</text>
+<path d="M606 164 L633 164" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M633 164 L624.0 168.3 L624.0 159.7 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M578 140 L578 115" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M578 115 L582.3 124.0 L573.7 124.0 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="636" y="143" width="52" height="42" rx="8" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="662" y="170" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">200</text>
+<path d="M662 140 L662 115" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M662 115 L666.3 124.0 L657.7 124.0 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="578" y="216" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">256 units per layer</text>
+<path d="M693 90 L733 90" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M733 90 L724.0 94.3 L724.0 85.7 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="740" y="60" width="191" height="60" rx="10" fill="#DCF6EF" stroke="#7AC9B7" stroke-width="1.5"/>
+<text x="835.5" y="85" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#007463" text-anchor="middle">Final state</text>
+<text x="835.5" y="108" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#007463" text-anchor="middle">Dropout + linear</text>
+<path d="M835 124 L835 153" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M835 153 L830.7 144.0 L839.3 144.0 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="740" y="160" width="191" height="60" rx="10" fill="#102943" stroke="#102943" stroke-width="1.5"/>
+<text x="835.5" y="185" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF" text-anchor="middle">Sigmoid</text>
+<text x="835.5" y="208" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#C8DDFB" text-anchor="middle">P(positive)</text>
+<path d="M107 232 L107 269 L222 269" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M222 269 L213.0 273.3 L213.0 264.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="236" y="275" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#47617B" text-anchor="start">Use labels for the loss. Select weights on validation data and test once.</text>
+</svg>

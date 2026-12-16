@@ -1,8 +1,8 @@
 # Neural Network Modeling
 
-Nine Python and Jupyter templates for image classification, text analysis, language generation, and PyTorch training. Pick a task below, follow the diagram, then adapt the linked code.
+Eleven Python and Jupyter templates for image classification, text analysis, language generation, and PyTorch training. Pick a task below, follow the diagram, then adapt the linked code.
 
-[Run a first example](#quick-start) · [Compare output layers and losses](#outputs-and-losses) · [Connect a chat model to Python](#08-tool-calling)
+[Quick start](#quick-start) · [Train on reviews](#10-review-sentiment) · [Run a public LLM](#11-public-llm-chat) · [Compare output layers and losses](#outputs-and-losses) · [Connect a chat model to Python](#08-tool-calling)
 
 ## Choose a template
 
@@ -17,6 +17,8 @@ Nine Python and Jupyter templates for image classification, text analysis, langu
 | Compare decoding strategies, draft replies, or describe images | [07 · LLM generation](#07-llm-generation) | [Notebook](templates/07_llm_generation.ipynb) · [Python](templates/07_llm_generation.py) |
 | Let a chat assistant request a calculation | [08 · Tool calling](#08-tool-calling) | [Notebook](templates/08_llm_tool_calling.ipynb) · [Python](templates/08_llm_tool_calling.py) |
 | Test a training loop or resume from a checkpoint | [09 · PyTorch training](#09-pytorch-training) | [Notebook](templates/09_pytorch_reference.ipynb) · [Python](templates/09_pytorch_reference.py) |
+| Train and save a review classifier from paired text files | [10 · Review sentiment](#10-review-sentiment) | [Notebook](templates/10_review_sentiment.ipynb) · [Python](templates/10_review_sentiment.py) |
+| Run a public language model locally and chat across turns | [11 · Public LLM chat](#11-public-llm-chat) | [Notebook](templates/11_public_llm.ipynb) · [Python](templates/11_public_llm.py) |
 
 ## Quick start
 
@@ -40,7 +42,7 @@ Each notebook has a matching `.py` file with VS Code `# %%` cells. The example c
 
 - **Vision** · Install `torchvision`. Templates 01 and 02 expect local Torchvision datasets under `data/`. Template 03 loads ImageNet weights and your own image folders.
 - **Text** · Use `data/corpus.txt` for 04. Install `matplotlib` and `scikit-learn` for its optional t-SNE plot. For 05 and 06, supply lists of texts and matching binary labels.
-- **Generation** · Install `transformers` for 07 and `Pillow` for images. Choose checkpoints you can access and configure any required authentication outside the repository. Template 08 works with any compatible chat callback.
+- **Generation** · Install `transformers` for 07 and 11 and `Pillow` for images. Choose checkpoints you can access and configure any required authentication outside the repository. Template 08 works with any compatible chat callback.
 
 ## Vision
 
@@ -135,14 +137,74 @@ The expected unit price is **$6**. The model must emit a single tagged request s
 
 **Check the training loop first.** `train_linear_example` fits a line to synthetic data. Replace the dataset and model for your project. To resume training, save the epoch and both state dictionaries with `save_checkpoint`, recreate the same model and optimizer, then call `restore_checkpoint`.
 
-### Outputs and losses
+## Project walkthroughs
+
+### 10 Review sentiment
+
+![Aligned reviews and labels feed a classifier. The network embeds 200 positions into 400 features each, runs two LSTM layers, and classifies the final state.](docs/diagrams/10-review-sentiment.svg)
+
+**Start with exported feedback.** The [notebook](templates/10_review_sentiment.ipynb) and [script](templates/10_review_sentiment.py) cover training, evaluation, and saving the vocabulary with the model. Put one review and its matching label on the same line number in two UTF-8 files.
+
+| Line | `data/reviews.txt` | `data/labels.txt` |
+| :-- | :-- | :-- |
+| 1 | The package arrived a day early. | positive |
+| 2 | The screen cracked after one use. | negative |
+
+Include at least three usable reviews per class so every split contains both labels. Use a larger, representative sample for performance estimates. `split_reviews` reserves about 10% of each class for validation and another 10% for testing. `fit` restores the weights with the lowest validation loss.
+
+**Which LSTM should I use?** [05](#05-lstm) packs variable-length sequences to skip padding. This workflow keeps the first 200 words and pads shorter reviews on the left so the last position always contains a word. The two models use different embedding widths and checkpoints.
+
+<details>
+<summary>Train on two files and classify a new review</summary>
+
+```python
+from runpy import run_path
+import torch
+
+reviews = run_path("templates/10_review_sentiment.py")
+train, valid, test = reviews["split_reviews"](reviews["read_reviews"]("data"))
+vocab = reviews["build_vocabulary"](train)
+loader = reviews["make_loader"]
+model = reviews["ReviewLSTM"](len(vocab) + 2)
+model.to("cuda" if torch.cuda.is_available() else "cpu")
+history = reviews["fit"](model, loader(train, vocab, shuffle=True), loader(valid, vocab))
+print(reviews["run_epoch"](model, loader(test, vocab)))
+print(reviews["predict"](model, "The package arrived early.", vocab))
+```
+
+</details>
+
+### 11 Public LLM chat
+
+![A chat template and tokenizer turn messages into token IDs. SmolLM2 generates new IDs, which are decoded and added to the conversation.](docs/diagrams/11-public-llm.svg)
+
+**Run a chat model locally.** [SmolLM2-135M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct) downloads without a login and runs on CPU or CUDA. The first run needs internet access. Use `load_model(local_only=True)` to reuse cached weights offline. This small model can produce inaccurate replies, so check its drafts.
+
+Install `torch` and `transformers`, then run this from the repository root.
+
+```python
+from runpy import run_path
+
+chat = run_path("templates/11_public_llm.py")
+model, tokenizer = chat["load_model"]()
+generate = chat["pipeline_chat"](model, tokenizer)
+history = [{"role": "system", "content": "You are a helpful assistant."}]
+print(chat["ask"](history, "What is customer satisfaction?", generate))
+print(chat["ask"](history, "How can I measure it?", generate))
+```
+
+**Inspect the response.** In the [notebook](templates/11_public_llm.ipynb) or [script](templates/11_public_llm.py), compare `inspect_tokens` for `"good"` and `" good"`, then use `next_tokens` to rank likely continuations. Try greedy decoding and top-k sampling with `chat_turn`. For a different model, pass its ID to `load_model`. [Llama 3.2 1B Instruct](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) requires separate access approval.
+
+[Back to templates](#choose-a-template)
+
+## Outputs and losses
 
 For a batch of `B` examples and `C` classes, pass raw model outputs to the loss. Convert logits to probabilities when interpreting a prediction.
 
 | Task | Model output | Target | Training loss | Prediction |
 | :-- | :-- | :-- | :-- | :-- |
 | Images · 01–03 | `[B, C]` logits | `[B]` integer class IDs | `CrossEntropyLoss` | `softmax(dim=1)` or `argmax(dim=1)` |
-| Sentiment · 05–06 | `[B]` logits | `[B]` float labels, 0 or 1 | `BCEWithLogitsLoss` | `sigmoid()` ≥ 0.5 for positive |
+| Sentiment · 05, 06, 10 | `[B]` logits | `[B]` float labels, 0 or 1 | `BCEWithLogitsLoss` | `sigmoid()` ≥ 0.5 for positive |
 | Regression · 09 | `[B, 1]` values | `[B, 1]` float values | `L1Loss` | Use the value directly |
 
 [Back to templates](#choose-a-template)
