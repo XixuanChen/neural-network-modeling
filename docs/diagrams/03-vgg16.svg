@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="256" viewBox="0 0 960 256" role="img" aria-labelledby="title description">
+<title id="title">VGG16 · Transfer learning</title><desc id="description">Frozen feature layers and the first two classifier layers transform a photo into 4,096 values. Train only the new linear layer. Optionally cache the features and reuse them.</desc>
+<rect width="960" height="256" fill="#F6F9FD" rx="16"/>
+<rect x="161" y="21" width="535" height="166" rx="12" fill="#E6EEF8" stroke="none" stroke-width="1.5"/>
+<text x="429" y="46" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">FROZEN VGG16   /   IMAGENET WEIGHTS</text>
+<text x="80" y="46" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">PHOTO</text>
+<text x="832" y="46" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">TRAINABLE</text>
+<rect x="52" y="71" width="68" height="68" rx="3" fill="#B8D5FE" stroke="#1656C4" stroke-width="1.4"/>
+<rect x="46" y="77" width="68" height="68" rx="3" fill="#B8D5FE" stroke="#1656C4" stroke-width="1.4"/>
+<rect x="40" y="83" width="68" height="68" rx="3" fill="#E6F0FF" stroke="#1656C4" stroke-width="1.4"/>
+<path d="M57.0 84.0 v66 M41.0 100.0 h66" fill="none" stroke="#8AADDE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74.0 84.0 v66 M41.0 117.0 h66" fill="none" stroke="#8AADDE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M91.0 84.0 v66 M41.0 134.0 h66" fill="none" stroke="#8AADDE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="57" y="100" width="34" height="34" rx="1" fill="#558FE9" stroke="none" stroke-width="1.5"/>
+<path d="M130 111 L174 111" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 111 L165.0 115.3 L165.0 106.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="189" y="73.5" width="6" height="75" rx="1" fill="#1656C4" stroke="none" stroke-width="1.5"/>
+<rect x="197" y="73.5" width="6" height="75" rx="1" fill="#1656C4" stroke="none" stroke-width="1.5"/>
+<rect x="227" y="78.5" width="6" height="65" rx="1" fill="#1656C4" stroke="none" stroke-width="1.5"/>
+<rect x="235" y="78.5" width="6" height="65" rx="1" fill="#1656C4" stroke="none" stroke-width="1.5"/>
+<rect x="267" y="83" width="6" height="56" rx="1" fill="#1656C4" stroke="none" stroke-width="1.5"/>
+<rect x="275" y="83" width="6" height="56" rx="1" fill="#1656C4" stroke="none" stroke-width="1.5"/>
+<rect x="283" y="83" width="6" height="56" rx="1" fill="#1656C4" stroke="none" stroke-width="1.5"/>
+<rect x="312" y="88.5" width="6" height="45" rx="1" fill="#1656C4" stroke="none" stroke-width="1.5"/>
+<rect x="320" y="88.5" width="6" height="45" rx="1" fill="#1656C4" stroke="none" stroke-width="1.5"/>
+<rect x="328" y="88.5" width="6" height="45" rx="1" fill="#1656C4" stroke="none" stroke-width="1.5"/>
+<rect x="357" y="93" width="6" height="36" rx="1" fill="#1656C4" stroke="none" stroke-width="1.5"/>
+<rect x="365" y="93" width="6" height="36" rx="1" fill="#1656C4" stroke="none" stroke-width="1.5"/>
+<rect x="373" y="93" width="6" height="36" rx="1" fill="#1656C4" stroke="none" stroke-width="1.5"/>
+<path d="M394 111 L425 111" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M425 111 L416.0 115.3 L416.0 106.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="435" y="79" width="131" height="64" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="500.5" y="106" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Classifier</text>
+<text x="500.5" y="129" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">First 2 layers</text>
+<path d="M574 111 L604 111" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M604 111 L595.0 115.3 L595.0 106.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="614" y="71" width="14" height="11" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="614" y="85" width="14" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="614" y="99" width="14" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="614" y="113" width="14" height="11" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="614" y="127" width="14" height="11" rx="2" fill="#6396EE" stroke="none" stroke-width="1.5"/>
+<rect x="614" y="141" width="14" height="11" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="631" y="71" width="14" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="631" y="85" width="14" height="11" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="631" y="99" width="14" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="631" y="113" width="14" height="11" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="631" y="127" width="14" height="11" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="631" y="141" width="14" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="648" y="71" width="14" height="11" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="648" y="85" width="14" height="11" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="648" y="99" width="14" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="648" y="113" width="14" height="11" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="648" y="127" width="14" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="648" y="141" width="14" height="11" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<path d="M677 111 L736 111" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M736 111 L727.0 115.3 L727.0 106.7 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="745" y="78" width="180" height="66" rx="10" fill="#DCF6EF" stroke="#7AC9B7" stroke-width="1.5"/>
+<text x="835" y="106" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#007463" text-anchor="middle">Linear layer</text>
+<text x="835" y="129" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#007463" text-anchor="middle">4,096 → C logits</text>
+<text x="80" y="181" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">224 × 224</text>
+<text x="288" y="172" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">5 conv blocks + pooling</text>
+<text x="629" y="172" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">4,096 values</text>
+<path d="M691 112 L691 220 L805 220 L805 153" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M805 153 L809.3 162.0 L800.7 162.0 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="691" cy="111" r="4" fill="#007463" stroke="none" stroke-width="2"/>
+<text x="663" y="226" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" fill="#007463" text-anchor="end">Optional cache for repeated training runs</text>
+</svg>

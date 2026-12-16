@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" role="img" aria-labelledby="title description">
+<title id="title">Word2Vec · Skip-gram</title><desc id="description">The center vector is compared with one nearby context and five noise samples. The loss rewards a high dot product for the nearby context and low dot products for noise.</desc>
+<rect width="960" height="264" fill="#F6F9FD" rx="16"/>
+<text x="103" y="31" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">TOKEN PAIR</text>
+<text x="363" y="31" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">EMBEDDING TABLES</text>
+<text x="642" y="31" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">DOT PRODUCTS</text>
+<text x="861" y="31" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">LOSS TARGET</text>
+<rect x="28" y="53" width="150" height="62" rx="10" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="103" y="79" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">“delivery”</text>
+<text x="103" y="102" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1656C4" text-anchor="middle">Center word</text>
+<rect x="28" y="145" width="150" height="88" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="103" y="184" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">“late”</text>
+<text x="103" y="207" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">+ 5 noise IDs</text>
+<path d="M187 84 L244 84" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M244 84 L235.0 88.3 L235.0 79.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M187 189 L244 189" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M244 189 L235.0 193.3 L235.0 184.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="253" y="53" width="215" height="62" rx="10" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="360.5" y="79" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">Center table</text>
+<text x="360.5" y="102" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1656C4" text-anchor="middle">1 × 128</text>
+<rect x="253" y="155" width="215" height="69" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="360.5" y="184.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Context table</text>
+<text x="360.5" y="207.5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">6 × 128</text>
+<path d="M477 84 L530 84 L530 135 L560 135" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560 135 L551.0 139.3 L551.0 130.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M477 189 L530 189 L530 135" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="580" cy="135" r="18" fill="#102943" stroke="none" stroke-width="2"/>
+<text x="580" y="142" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" fill="#FFFFFF" text-anchor="middle">×</text>
+<path d="M598 135 L620 135 L620 84 L650 84" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M650 84 L641.0 88.3 L641.0 79.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620 135 L620 189 L650 189" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M650 189 L641.0 193.3 L641.0 184.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="670" cy="84" r="8" fill="#007463" stroke="none" stroke-width="2"/>
+<circle cx="670" cy="149" r="6" fill="#A04614" stroke="none" stroke-width="2"/>
+<circle cx="670" cy="169" r="6" fill="#A04614" stroke="none" stroke-width="2"/>
+<circle cx="670" cy="189" r="6" fill="#A04614" stroke="none" stroke-width="2"/>
+<circle cx="670" cy="209" r="6" fill="#A04614" stroke="none" stroke-width="2"/>
+<circle cx="670" cy="229" r="6" fill="#A04614" stroke="none" stroke-width="2"/>
+<path d="M696 84 L774 84" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M774 84 L765.0 88.3 L765.0 79.7 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M696 189 L774 189" fill="none" stroke="#A04614" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M774 189 L765.0 193.3 L765.0 184.7 Z" fill="#A04614" stroke="#A04614" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="784" y="53" width="151" height="62" rx="10" fill="#DCF6EF" stroke="#7AC9B7" stroke-width="1.5"/>
+<text x="859.5" y="79" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#007463" text-anchor="middle">Raise score</text>
+<text x="859.5" y="102" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#007463" text-anchor="middle">Real context</text>
+<rect x="784" y="158" width="151" height="62" rx="10" fill="#FFF0DF" stroke="#F6BC8F" stroke-width="1.5"/>
+<text x="859.5" y="184" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#A04614" text-anchor="middle">Lower scores</text>
+<text x="859.5" y="207" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#A04614" text-anchor="middle">Noise samples</text>
+</svg>

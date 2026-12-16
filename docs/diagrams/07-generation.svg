@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="258" viewBox="0 0 960 258" role="img" aria-labelledby="title description">
+<title id="title">LLM generation · Autoregressive decoding</title><desc id="description">Tokenize a prompt, score the next token, select from the top k tokens, and append one ID. Repeat until the end token or length limit, then decode the new IDs.</desc>
+<rect width="960" height="258" fill="#F6F9FD" rx="16"/>
+<text x="100" y="34" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">PROMPT</text>
+<text x="299" y="34" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">CAUSAL MODEL</text>
+<text x="511" y="34" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">LAST POSITION</text>
+<text x="704" y="34" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">SELECT</text>
+<text x="874" y="34" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">REPLY</text>
+<rect x="22" y="72" width="153" height="84" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="98.5" y="109" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Tokenizer</text>
+<text x="98.5" y="132" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">Input IDs</text>
+<path d="M179 114 L219 114" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M219 114 L210.0 118.3 L210.0 109.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="225" y="62" width="148" height="103" rx="8" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<rect x="248" y="75" width="101" height="12" rx="3" fill="#92BBFB" stroke="none" stroke-width="1.5"/>
+<rect x="248" y="92" width="101" height="12" rx="3" fill="#5C93EB" stroke="none" stroke-width="1.5"/>
+<rect x="248" y="109" width="101" height="12" rx="3" fill="#1656C4" stroke="none" stroke-width="1.5"/>
+<text x="299" y="146" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">Decoder</text>
+<path d="M379 114 L419 114" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M419 114 L410.0 118.3 L410.0 109.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="425" y="72" width="172" height="84" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="511" y="109" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Top k logits</text>
+<text x="511" y="132" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">Softmax over k</text>
+<path d="M603 114 L630 114" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M630 114 L621.0 118.3 L621.0 109.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="636" y="72" width="136" height="84" rx="10" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="704" y="109" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">Sample ID</text>
+<text x="704" y="132" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1656C4" text-anchor="middle">Append it</text>
+<path d="M778 114 L807 114" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M807 114 L798.0 118.3 L798.0 109.7 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="814" y="72" width="124" height="84" rx="10" fill="#DCF6EF" stroke="#7AC9B7" stroke-width="1.5"/>
+<text x="876" y="109" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#007463" text-anchor="middle">Decode</text>
+<text x="876" y="132" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#007463" text-anchor="middle">New IDs</text>
+<path d="M704 160 L704 215 L299 215 L299 171" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M299 171 L303.3 180.0 L294.7 180.0 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="351" y="198" width="307" height="34" rx="0" fill="#F6F9FD" stroke="none" stroke-width="1.5"/>
+<text x="504" y="221" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">Repeat until EOS or token limit</text>
+<text x="876" y="187" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" fill="#007463" text-anchor="middle">On stop</text>
+</svg>

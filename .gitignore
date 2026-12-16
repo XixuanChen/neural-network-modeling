@@ -1,0 +1,18 @@
+# Local datasets, output, and weights
+/data/
+/outputs/
+/checkpoints/
+*.pt
+*.pth
+*.safetensors
+
+# Environments and notebook metadata
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local credentials and settings
+.env
+.env.*
+.Rhistory

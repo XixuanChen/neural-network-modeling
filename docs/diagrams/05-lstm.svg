@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 960 302" role="img" aria-labelledby="title description">
+<title id="title">LSTM · Recurrent state</title><desc id="description">Shared word embeddings feed the same two LSTM layers at every time step. States pass along each row. Only the last valid top-layer hidden state reaches the classifier.</desc>
+<rect width="960" height="302" fill="#F6F9FD" rx="16"/>
+<text x="84" y="29" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">LAYERS</text>
+<text x="386" y="29" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">SEQUENCE ORDER</text>
+<text x="795" y="29" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">REVIEW CLASSIFIER</text>
+<text x="84" y="75" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Layer 2</text>
+<text x="84" y="96" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">128 units</text>
+<text x="84" y="157" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Layer 1</text>
+<text x="84" y="178" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">128 units</text>
+<text x="84" y="237" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Embedding</text>
+<text x="84" y="258" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">128 values</text>
+<rect x="161" y="53" width="106" height="50" rx="10" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="214" y="84" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">LSTM</text>
+<path d="M270 78 L321 78" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M321 78 L312.0 82.3 L312.0 73.7 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="161" y="135" width="106" height="50" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="214" y="166" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">LSTM</text>
+<path d="M270 160 L321 160" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M321 160 L312.0 164.3 L312.0 155.7 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214 131 L214 107" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214 107 L218.3 116.0 L209.7 116.0 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214 212 L214 190" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214 190 L218.3 199.0 L209.7 199.0 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="168" y="217" width="10" height="11" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="168" y="230" width="10" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="180" y="217" width="10" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="180" y="230" width="10" height="11" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="192" y="217" width="10" height="11" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="192" y="230" width="10" height="11" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="204" y="217" width="10" height="11" rx="2" fill="#6396EE" stroke="none" stroke-width="1.5"/>
+<rect x="204" y="230" width="10" height="11" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="216" y="217" width="10" height="11" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="216" y="230" width="10" height="11" rx="2" fill="#6396EE" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="217" width="10" height="11" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="228" y="230" width="10" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="240" y="217" width="10" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="240" y="230" width="10" height="11" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="252" y="217" width="10" height="11" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="252" y="230" width="10" height="11" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<text x="214" y="272" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" fill="#102943" text-anchor="middle">“very”</text>
+<rect x="325" y="53" width="106" height="50" rx="10" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="378" y="84" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">LSTM</text>
+<path d="M434 78 L485 78" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M485 78 L476.0 82.3 L476.0 73.7 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="325" y="135" width="106" height="50" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="378" y="166" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">LSTM</text>
+<path d="M434 160 L485 160" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M485 160 L476.0 164.3 L476.0 155.7 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M378 131 L378 107" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M378 107 L382.3 116.0 L373.7 116.0 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M378 212 L378 190" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M378 190 L382.3 199.0 L373.7 199.0 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="332" y="217" width="10" height="11" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="332" y="230" width="10" height="11" rx="2" fill="#6396EE" stroke="none" stroke-width="1.5"/>
+<rect x="344" y="217" width="10" height="11" rx="2" fill="#6396EE" stroke="none" stroke-width="1.5"/>
+<rect x="344" y="230" width="10" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="356" y="217" width="10" height="11" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="356" y="230" width="10" height="11" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="368" y="217" width="10" height="11" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="368" y="230" width="10" height="11" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="380" y="217" width="10" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="380" y="230" width="10" height="11" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="392" y="217" width="10" height="11" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="392" y="230" width="10" height="11" rx="2" fill="#6396EE" stroke="none" stroke-width="1.5"/>
+<rect x="404" y="217" width="10" height="11" rx="2" fill="#6396EE" stroke="none" stroke-width="1.5"/>
+<rect x="404" y="230" width="10" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="416" y="217" width="10" height="11" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="416" y="230" width="10" height="11" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<text x="378" y="272" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" fill="#102943" text-anchor="middle">“fast”</text>
+<rect x="489" y="53" width="106" height="50" rx="10" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="542" y="84" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">LSTM</text>
+<rect x="489" y="135" width="106" height="50" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="542" y="166" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">LSTM</text>
+<path d="M542 131 L542 107" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M542 107 L546.3 116.0 L537.7 116.0 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M542 212 L542 190" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M542 190 L546.3 199.0 L537.7 199.0 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="496" y="217" width="10" height="11" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="496" y="230" width="10" height="11" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="508" y="217" width="10" height="11" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="508" y="230" width="10" height="11" rx="2" fill="#6396EE" stroke="none" stroke-width="1.5"/>
+<rect x="520" y="217" width="10" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="520" y="230" width="10" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="532" y="217" width="10" height="11" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="532" y="230" width="10" height="11" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="544" y="217" width="10" height="11" rx="2" fill="#6396EE" stroke="none" stroke-width="1.5"/>
+<rect x="544" y="230" width="10" height="11" rx="2" fill="#8BB7FD" stroke="none" stroke-width="1.5"/>
+<rect x="556" y="217" width="10" height="11" rx="2" fill="#1D56AC" stroke="none" stroke-width="1.5"/>
+<rect x="556" y="230" width="10" height="11" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="568" y="217" width="10" height="11" rx="2" fill="#3A75D5" stroke="none" stroke-width="1.5"/>
+<rect x="568" y="230" width="10" height="11" rx="2" fill="#6396EE" stroke="none" stroke-width="1.5"/>
+<rect x="580" y="217" width="10" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<rect x="580" y="230" width="10" height="11" rx="2" fill="#B8D5FE" stroke="none" stroke-width="1.5"/>
+<text x="542" y="272" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" fill="#102943" text-anchor="middle">“delivery”</text>
+<path d="M602 78 L673 78" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M673 78 L664.0 82.3 L664.0 73.7 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="682" y="47" width="241" height="62" rx="10" fill="#DCF6EF" stroke="#7AC9B7" stroke-width="1.5"/>
+<text x="802.5" y="73" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#007463" text-anchor="middle">Last hidden state</text>
+<text x="802.5" y="96" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#007463" text-anchor="middle">Top layer · 128 values</text>
+<path d="M802 113 L802 137" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M802 137 L797.7 128.0 L806.3 128.0 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="682" y="142" width="241" height="58" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="802.5" y="166" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Dropout + linear</text>
+<text x="802.5" y="189" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">30% · 128 → 1</text>
+<path d="M802 203 L802 226" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M802 226 L797.7 217.0 L806.3 217.0 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="682" y="231" width="241" height="49" rx="10" fill="#102943" stroke="#102943" stroke-width="1.5"/>
+<text x="802.5" y="261.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF" text-anchor="middle">Sentiment logit</text>
+</svg>

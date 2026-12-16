@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" aria-labelledby="title description">
+<title id="title">Transformer · Encoder and pooling</title><desc id="description">Token and position vectors are added. A four-head attention layer and a feed-forward network each have a residual connection and layer normalization. Padding is excluded from attention keys and max pooling.</desc>
+<rect width="960" height="310" fill="#F6F9FD" rx="16"/>
+<text x="99" y="33" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">EMBEDDINGS</text>
+<text x="497" y="33" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">ONE ENCODER BLOCK</text>
+<text x="843" y="33" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">READOUT</text>
+<rect x="228" y="52" width="496" height="186" rx="12" fill="#E8EFF9" stroke="none" stroke-width="1.5"/>
+<rect x="24" y="65" width="142" height="60" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="95" y="90" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Token</text>
+<text x="95" y="113" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">64 values</text>
+<rect x="24" y="168" width="142" height="60" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="95" y="193" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Position</text>
+<text x="95" y="216" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">64 values</text>
+<path d="M171 95 L196 95 L196 127" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M171 198 L196 198 L196 165" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="196" cy="146" r="16" fill="#102943" stroke="none" stroke-width="2"/>
+<text x="196" y="152" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#FFFFFF" text-anchor="middle">+</text>
+<path d="M213 146 L251 146" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M251 146 L242.0 150.3 L242.0 141.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="258" y="111" width="142" height="70" rx="10" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="329" y="141" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">Attention</text>
+<text x="329" y="164" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1656C4" text-anchor="middle">4 heads</text>
+<path d="M404 146 L422 146" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M422 146 L413.0 150.3 L413.0 141.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="426" y="111" width="69" height="70" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="460.5" y="141" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Add</text>
+<text x="460.5" y="164" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">Norm</text>
+<path d="M242 146 L242 77 L460 77 L460 104" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460 104 L455.7 95.0 L464.3 95.0 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="242" cy="146" r="3.5" fill="#1656C4" stroke="none" stroke-width="2"/>
+<path d="M499 146 L519 146" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M519 146 L510.0 150.3 L510.0 141.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="524" y="111" width="112" height="70" rx="10" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="580" y="141" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">FFN</text>
+<text x="580" y="164" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1656C4" text-anchor="middle">64→128→64</text>
+<path d="M640 146 L655 146" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M655 146 L646.0 150.3 L646.0 141.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="660" y="111" width="59" height="70" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="689.5" y="141" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Add</text>
+<text x="689.5" y="164" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">Norm</text>
+<path d="M508 146 L508 77 L690 77 L690 104" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690 104 L685.7 95.0 L694.3 95.0 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="508" cy="146" r="3.5" fill="#1656C4" stroke="none" stroke-width="2"/>
+<path d="M721 146 L743 146 L743 98 L765 98" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M765 98 L756.0 102.3 L756.0 93.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="771" y="63" width="164" height="70" rx="10" fill="#DCF6EF" stroke="#7AC9B7" stroke-width="1.5"/>
+<text x="853" y="93" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#007463" text-anchor="middle">Max over time</text>
+<text x="853" y="116" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#007463" text-anchor="middle">64 values</text>
+<path d="M853 139 L853 173" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M853 173 L848.7 164.0 L857.3 164.0 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="771" y="179" width="164" height="72" rx="10" fill="#102943" stroke="#102943" stroke-width="1.5"/>
+<text x="853" y="210" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF" text-anchor="middle">Dropout + linear</text>
+<text x="853" y="233" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#C8DDFB" text-anchor="middle">20% · 1 logit</text>
+<path d="M207 271 L329 271 L329 189" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M329 189 L333.3 198.0 L324.7 198.0 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M329 271 L755 271 L755 119 L765 119" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M765 119 L756.0 123.3 L756.0 114.7 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="329" cy="271" r="4" fill="#007463" stroke="none" stroke-width="2"/>
+<text x="117" y="277" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#007463" text-anchor="middle">Padding mask</text>
+<text x="522" y="220" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#47617B" text-anchor="middle">Add the input, then normalize.</text>
+</svg>

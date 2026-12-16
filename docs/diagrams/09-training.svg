@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="273" viewBox="0 0 960 273" role="img" aria-labelledby="title description">
+<title id="title">PyTorch · Mini-batch training and validation</title><desc id="description">Use the first 80 synthetic samples to fit a linear model by minimizing mean absolute error with SGD. After training, measure MAE on the other 20 samples with gradients off.</desc>
+<rect width="960" height="273" fill="#F6F9FD" rx="16"/>
+<text x="104" y="32" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">SYNTHETIC DATA</text>
+<text x="537" y="32" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">TRAINING LOOP</text>
+<text x="864" y="32" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#47617B" text-anchor="middle">UPDATE</text>
+<rect x="23" y="62" width="163" height="74" rx="10" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="104.5" y="94" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">80 train</text>
+<text x="104.5" y="117" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1656C4" text-anchor="middle">Batch of 16</text>
+<path d="M192 99 L224 99" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M224 99 L215.0 103.3 L215.0 94.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="231" y="62" width="145" height="74" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="303.5" y="94" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Linear(1, 1)</text>
+<text x="303.5" y="117" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">ŷ = wx + b</text>
+<path d="M383 99 L410 99" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M410 99 L401.0 103.3 L401.0 94.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="417" y="62" width="134" height="74" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="484" y="94" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">L1 loss</text>
+<text x="484" y="117" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">MAE</text>
+<path d="M558 99 L589 99" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M589 99 L580.0 103.3 L580.0 94.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="596" y="62" width="146" height="74" rx="10" fill="#FFFFFF" stroke="#BED0E5" stroke-width="1.5"/>
+<text x="669" y="94" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#102943" text-anchor="middle">Backward</text>
+<text x="669" y="117" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47617B" text-anchor="middle">Gradients</text>
+<path d="M749 99 L780 99" fill="none" stroke="#47617B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M780 99 L771.0 103.3 L771.0 94.7 Z" fill="#47617B" stroke="#47617B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="787" y="62" width="151" height="74" rx="10" fill="#E6F0FF" stroke="#8AADDE" stroke-width="1.5"/>
+<text x="862.5" y="94" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1656C4" text-anchor="middle">SGD step</text>
+<text x="862.5" y="117" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1656C4" text-anchor="middle">lr = 0.01</text>
+<path d="M861 143 L861 168 L303 168 L303 143" fill="none" stroke="#1656C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M303 143 L307.3 152.0 L298.7 152.0 Z" fill="#1656C4" stroke="#1656C4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="442" y="150" width="272" height="38" rx="0" fill="#F6F9FD" stroke="none" stroke-width="1.5"/>
+<text x="577" y="174" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" fill="#1656C4" text-anchor="middle">Update weights for next batch</text>
+<rect x="23" y="198" width="163" height="55" rx="10" fill="#DCF6EF" stroke="#7AC9B7" stroke-width="1.5"/>
+<text x="104.5" y="231.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#007463" text-anchor="middle">20 validation</text>
+<path d="M192 225 L224 225" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M224 225 L215.0 229.3 L215.0 220.7 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="231" y="198" width="320" height="55" rx="10" fill="#DCF6EF" stroke="#7AC9B7" stroke-width="1.5"/>
+<text x="391" y="231.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#007463" text-anchor="middle">Trained model · inference mode</text>
+<path d="M558 225 L589 225" fill="none" stroke="#007463" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M589 225 L580.0 229.3 L580.0 220.7 Z" fill="#007463" stroke="#007463" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="596" y="198" width="342" height="55" rx="10" fill="#102943" stroke="#102943" stroke-width="1.5"/>
+<text x="767" y="231.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF" text-anchor="middle">Validation MAE · no weight updates</text>
+</svg>
